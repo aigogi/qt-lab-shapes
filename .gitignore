@@ -1,0 +1,32 @@
+# Результаты сборки
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*_autogen/
+compile_commands.json
+
+# Файлы Qt, которые создаются при сборке
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.qm
+*.o
+*.obj
+*.a
+
+# Личные настройки Qt Creator
+CMakeLists.txt.user*
+*.pro.user*
+
+# Редакторы и система
+.vscode/
+.idea/
+.DS_Store
+
+# База данных создаётся при запуске программы
+*.db
+*.db-journal
